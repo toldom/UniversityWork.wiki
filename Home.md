@@ -2,4 +2,4 @@
 
 [First Year overview](https://github.com/toldom/UniversityWork/wiki/First-Year)
 
-[Second Year overview]
+[Second Year overview](https://github.com/toldom/UniversityWork/wiki/Second-Year)
