@@ -1,6 +1,6 @@
 ## Second Year Overview
 
-In our second year, we took 
+Second year programming oriented courses were,
 
 Systems Programming (60-256) which dealt with C system calls and the UNIX environment. Taught by Dr. Jessica Chen
 
